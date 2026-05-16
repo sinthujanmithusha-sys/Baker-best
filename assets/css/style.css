@@ -1,0 +1,316 @@
+/* Custom CSS for Baker Best */
+:root {
+    --primary-brown: #391903;
+    --light-brown: #D2B48C;
+    --cream: #d1be89;
+    --dark-brown: #5e3205;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    padding-top: 76px;
+    background-color: var(--cream);
+}
+
+/* Navigation */
+.navbar {
+    background: linear-gradient(135deg, var(--dark-brown), var(--primary-brown));
+    box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+}
+
+.navbar-brand {
+    font-size: 1.8rem;
+}
+
+.handwritten {
+    font-family: 'Brush Script MT', cursive;
+    font-weight: bold;
+}
+
+.brand-text {
+    font-size: 2rem;
+}
+
+/* Hero Section */
+.hero {
+    background: linear-gradient(rgba(139, 69, 19, 0), rgba(139, 69, 19, 0)), 
+                url('https://images.unsplash.com/photo-1523294587484-bae6cc870010?fm=jpg&q=60&w=3000&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8Mnx8YmFraW5nJTIwYmFja2dyb3VuZHxlbnwwfHwwfHx8MA%3D%3D') center/cover;
+    color: rgb(255, 255, 255);
+    padding: 120px 0;
+    text-align: center;
+}
+
+.hero h1 {
+    font-size: 4rem;
+    margin-bottom: 1rem;
+}
+
+.hero .lead {
+    font-size: 1.5rem;
+    margin-bottom: 1rem;
+}
+
+/* Section Styling */
+.section-padding {
+    padding: 80px 0;
+}
+
+.section-title {
+    text-align: center;
+    font-size: 2.5rem;
+    margin-bottom: 3rem;
+    color: var(--primary-brown);
+}
+
+/* Cards */
+.card {
+    border: none;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+    transition: transform 0.3s ease;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+}
+
+.card-img-top {
+    height: 250px;
+    object-fit: cover;
+}
+
+/* Buttons */
+.btn-primary {
+    background: linear-gradient(135deg, var(--primary-brown), var(--dark-brown));
+    border: none;
+    padding: 12px 30px;
+    font-weight: 600;
+}
+
+.btn-primary:hover {
+    background: linear-gradient(135deg, var(--dark-brown), var(--primary-brown));
+    transform: translateY(-2px);
+}
+
+/* Menu Items */
+.menu-item {
+    padding: 20px 0;
+    border-bottom: 1px solid #724604;
+}
+
+.menu-item:last-child {
+    border-bottom: none;
+}
+
+.price {
+    font-weight: bold;
+    color: var(--primary-brown);
+    font-size: 1.2rem;
+}
+
+/* Instagram Posts */
+.instagram-post {
+    position: relative;
+    overflow: hidden;
+    border-radius: 10px;
+     height: 350px;;
+     width:350px;
+}
+
+.instagram-overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(128, 102, 68, 0.663);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    opacity: 0;
+    transition: opacity 0.3s ease;
+    color: white;
+    font-size: 2rem;
+}
+
+.instagram-post:hover .instagram-overlay {
+    opacity: 1;
+}
+
+/* Footer */
+footer {
+    background: linear-gradient(135deg, var(--dark-brown), var(--primary-brown));
+    color: white;
+    padding: 50px 0 20px;
+}
+
+.social-links a {
+    color: white;
+    font-size: 1.5rem;
+    margin-right: 15px;
+    transition: color 0.3s ease;
+}
+
+.social-links a:hover {
+    color: var(--light-brown);
+}
+
+/* Text Colors */
+.text-brown {
+    color: var(--primary-brown) !important;
+}
+
+.bg-brown {
+    background-color: var(--primary-brown) !important;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+    .hero h1 {
+        font-size: 2.5rem;
+    }
+    
+    .hero .lead {
+        font-size: 1.2rem;
+    }
+    
+    body {
+        padding-top: 66px;
+    }
+    .section-padding {
+            padding: 80px 0;
+            background: linear-gradient(135deg, #fdfcfb 0%, #e2d1c3 100%);
+        }
+        
+        .section-title {
+            text-align: center;
+            margin-bottom: 40px;
+            font-weight: 700;
+            color: #5a3921;
+            position: relative;
+        }
+        
+        .section-title:first-child {
+            font-size: 1.8rem;
+            color: #8b5a2b;
+            margin-bottom: 10px;
+        }
+        
+        .section-title:last-child {
+            font-size: 2.5rem;
+            margin-bottom: 50px;
+        }
+        
+        .section-title:last-child::after {
+            content: '';
+            position: absolute;
+            bottom: -15px;
+            left: 50%;
+            transform: translateX(-50%);
+            width: 100px;
+            height: 3px;
+            background-color: #d4a76a;
+        }
+        
+        .instagram-post {
+            position: relative;
+            overflow: hidden;
+            border-radius: 10px;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+            transition: all 0.5s ease;
+            cursor: pointer;
+        }
+        
+        .instagram-post img {
+            width: 100%;
+            height: 350px;
+            object-fit: cover;
+            transition: all 0.5s ease;
+        }
+        
+        .chef-overlay {
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            right: 0;
+            background: rgba(90, 57, 33, 0.85);
+            color: white;
+            padding: 20px;
+            transform: translateY(100%);
+            transition: transform 0.5s ease;
+            text-align: center;
+        }
+        
+        .chef-name {
+            font-size: 1.4rem;
+            font-weight: 600;
+            margin-bottom: 5px;
+        }
+        
+        .chef-role {
+            font-size: 1rem;
+            font-style: italic;
+            margin-bottom: 10px;
+        }
+        
+        .chef-bio {
+            font-size: 0.9rem;
+            line-height: 1.4;
+        }
+        
+        .instagram-post:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 15px 40px rgba(0, 0, 0, 0.2);
+        }
+        
+        .instagram-post:hover img {
+            transform: scale(1.05);
+        }
+        
+        .instagram-post:hover .chef-overlay {
+            transform: translateY(0);
+        }
+        
+        @keyframes fadeInUp {
+            from {
+                opacity: 0;
+                transform: translateY(30px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+        
+        .animate-fadeInUp {
+            animation: fadeInUp 0.8s ease forwards;
+        }
+        
+        .animate-delay-1 {
+            animation-delay: 0.2s;
+        }
+        
+        .animate-delay-2 {
+            animation-delay: 0.4s;
+        }
+        
+        .animate-delay-3 {
+            animation-delay: 0.6s;
+        }
+        
+        .pulse-animation {
+            animation: pulse 2s infinite;
+        }
+        
+        @keyframes pulse {
+            0% {
+                box-shadow: 0 0 0 0 rgba(212, 167, 106, 0.7);
+            }
+            70% {
+                box-shadow: 0 0 0 10px rgba(212, 167, 106, 0);
+            }
+            100% {
+                box-shadow: 0 0 0 0 rgba(212, 167, 106, 0);
+            }
+        }
+    
+}
